@@ -6,7 +6,7 @@
 
 Змест
 
-1. Беларускі альфабэт
+1. [Беларускі альфабэт](https://github.com/akalanitski/BeGramma/wiki/Беларускі-альфабэт)
 2. [Вымаўленьне](https://knihi.com/storage/padrucnik/vymaulennie.htm)
 3. [Грубыя памылкі](https://knihi.com/storage/padrucnik/pamylki.htm)
 4. [Лад мовы](https://knihi.com/storage/padrucnik/lad_movy.htm)
